@@ -8,8 +8,12 @@ I'm a self-taught developper.
 -Lists
 -Tables
 -Forms
+-HTML symbols
+-HTML layout
+-HTML grid
+
 ### CSS
--45% done 
+-70% done 
 
 ### Javascript
 - Data types
@@ -22,10 +26,13 @@ I'm a self-taught developper.
 ## Projects
 
 ### 1. Exploration frontpage
--Currently working
+- with CSS
+### 2. Website for a  Perfume business
+-with CSS
 
 ## Currently Learning
+
 - Javascript
 
 ## Next Goals
-- None
+- React 
