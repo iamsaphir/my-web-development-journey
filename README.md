@@ -13,7 +13,7 @@ I'm a self-taught developper.
 -HTML grid
 
 ### CSS
--70% done 
+-75% done 
 
 ### Javascript
 - Data types
