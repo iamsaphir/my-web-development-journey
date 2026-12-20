@@ -25,11 +25,14 @@ I'm a self-taught developper.
 
 ## Projects
 
-### 1. Exploration frontpage
+### 1. World Exploration frontpage
 - with CSS
 ### 2. Website for a  Perfume business
 -with CSS
-
+(November-December 2026)
+### 3. ElectroFind(a mini website to explore all electronics and their features.)
+-With CSS(animation,transition,colors)
+(18 December-)
 ## Currently Learning
 
 - Javascript
