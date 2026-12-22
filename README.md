@@ -14,6 +14,8 @@ I'm a self-taught developper.
 
 ### CSS
 -75% done 
+-animation
+-transition 
 
 ### Javascript
 - Data types
