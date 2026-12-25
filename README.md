@@ -16,6 +16,7 @@ I'm a self-taught developper.
 -75% done 
 -animation
 -transition 
+-infinite scroll
 
 ### Javascript
 - Data types
@@ -35,6 +36,7 @@ I'm a self-taught developper.
 ### 3. ElectroFind(a mini website to explore all electronics and their features.)
 -With CSS(animation,transition,colors)
 (18 December-)
+
 ## Currently Learning
 
 - Javascript
